@@ -8,6 +8,7 @@ Computer Engineering graduate with a background in Data Analytics at the master'
 Based in Toronto, Ontario, Canada.
 
 [LinkedIn](https://www.linkedin.com/in/zeelkumar-patel-zp11113138/) · [Email](mailto:ZEELPATEL1980@gmail.com)
+[Portfolio Website](https://zeelkumar.github.io/)
 
 ## Featured Projects
 
