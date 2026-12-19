@@ -11,11 +11,50 @@ Based in Toronto, Ontario, Canada.
 
 ## Featured Projects
 
-| Project | Key Highlights | Live Demo |
-|---|---|---|
-| [Digital Commerce Analytics](https://github.com/Zeelkumar/digital-commerce-analytics-platform) | 4.29M GA4 events, BigQuery, Power BI, DAX | [Dashboard](https://zeelkumar.github.io/digital-commerce-analytics-platform/) |
-| [Canadian Financial Intelligence](https://github.com/Zeelkumar/canadian-financial-intelligence-platform) | 12,513 validated observations, automated ETL, PostgreSQL | [Dashboard](https://zeelkumar-financial-intelligence.streamlit.app/) |
-| [Credit Card Default Risk](https://github.com/Zeelkumar/credit-card-default-risk-analysis) | 30,000 customer records, machine learning, SHAP, risk analysis | [Dashboard](https://zeelkumar-credit-risk-analysis.streamlit.app/) |
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="40%">
+<a href="https://github.com/Zeelkumar/digital-commerce-analytics-platform">
+<img src="https://raw.githubusercontent.com/Zeelkumar/digital-commerce-analytics-platform/main/assets/commerce/sales.webp" width="100%">
+</a>
+</td>
+<td>
+<h3>Digital Commerce Analytics Platform</h3>
+<p>4.29M GA4 events analyzed using BigQuery, Python, SQL and Power BI.</p>
+<a href="https://github.com/Zeelkumar/digital-commerce-analytics-platform">Repository</a> ·
+<a href="https://zeelkumar.github.io/digital-commerce-analytics-platform/">Live Dashboard</a>
+</td>
+</tr>
+<tr>
+<td width="40%">
+<a href="https://github.com/Zeelkumar/canadian-financial-intelligence-platform">
+<img src="https://raw.githubusercontent.com/Zeelkumar/canadian-financial-intelligence-platform/main/assets/executive-overview.png" width="100%">
+</a>
+</td>
+<td>
+<h3>Canadian Financial Intelligence Platform</h3>
+<p>12,513 validated financial observations, automated ETL, PostgreSQL and interactive analytics.</p>
+<a href="https://github.com/Zeelkumar/canadian-financial-intelligence-platform">Repository</a> ·
+<a href="https://zeelkumar-financial-intelligence.streamlit.app/">Live Dashboard</a>
+</td>
+</tr>
+<tr>
+<td width="40%">
+<a href="https://github.com/Zeelkumar/credit-card-default-risk-analysis">
+<img src="https://raw.githubusercontent.com/Zeelkumar/credit-card-default-risk-analysis/main/images/model-performance.png" width="100%">
+</a>
+</td>
+<td>
+<h3>Credit Card Default Risk Analysis</h3>
+<p>30,000 customer records, machine learning, XGBoost, SHAP and business cost analysis.</p>
+<a href="https://github.com/Zeelkumar/credit-card-default-risk-analysis">Repository</a> ·
+<a href="https://zeelkumar-credit-risk-analysis.streamlit.app/">Live Dashboard</a>
+</td>
+</tr>
+</table>
 
 ## Technical Skills
 
